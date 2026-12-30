@@ -37,3 +37,8 @@ The algorithm is implemented in IEC 61131-3 languages and is **platform-independ
 This repository contains public documentation, diagrams, and demonstration data only. All rights reserved.
 
 The PLC source code is proprietary and is not included in this repository. The complete software implementation and adaptation to a specific PLC platform are available separately under a commercial agreement (including on-site deployment or customer-specific development).
+
+
+
+
+See [COPYRIGHT.md](COPYRIGHT.md) for details.
